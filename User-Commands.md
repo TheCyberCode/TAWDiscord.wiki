@@ -9,3 +9,4 @@
 * `-new` > This will create a private channel (which we call a ticket) between the user and staff members and support team. (Other users can be added upon request). Tickets close after 48 hours of inactivity.
 * `-add` > This will add a user into the ticket if you have permissions to do so.
 * `-remove` > This will remove a user from the ticket if you have permissions to do so.
+* `-lastseen` > This will tell you when a user last send a message [This will not work if the bot has restarted since said time]
